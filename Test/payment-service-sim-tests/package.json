@@ -1,0 +1,24 @@
+{
+  "name": "payment-service-sim-tests",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "NODE_ENV=test node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "test:watch": "NODE_ENV=test node --experimental-vm-modules node_modules/jest/bin/jest.js --watch",
+    "start": "node src/server.js"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "mongodb-memory-server": "^9.0.0",
+    "sinon": "^18.0.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "moment-timezone": "^0.5.40",
+    "mongoose": "^8.0.0",
+    "winston": "^3.18.3",
+   "cockatiel": "^2.5.2",
+    "express-rate-limit": "^7.1.5",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

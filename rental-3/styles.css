@@ -1,0 +1,138 @@
+/* General Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #fff3e0, #e0f7fa);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Auth and Houses Sections */
+#auth-section, #houses-section {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border: 2px solid #ffca28;
+}
+
+/* Headings */
+h2 {
+    color: #d81b60;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Inputs and Buttons */
+input, button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+}
+
+input {
+    background: #f3e5f5;
+    border: 2px solid #ab47bc;
+    transition: border-color 0.3s ease;
+}
+
+input:focus {
+    border-color: #ff5722;
+    outline: none;
+}
+
+button {
+    background: linear-gradient(90deg, #ff5722, #ffca28);
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(255, 87, 34, 0.4);
+}
+
+/* Links */
+a {
+    color: #0288d1;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #01579b;
+}
+
+/* House Cards */
+.house-card {
+    background: #e8f5e9;
+    border: 2px solid #4caf50;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.house-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 15px rgba(76, 175, 80, 0.3);
+}
+
+.booked {
+    background: #cfd8dc;
+    opacity: 0.8;
+    border-color: #78909c;
+}
+
+/* Image Gallery in House Cards */
+.house-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.house-gallery img {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+}
+
+/* Specific Styling */
+#location-filter {
+    background: #fffde7;
+    border: 2px solid #ffb300;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #37474f;
+    margin: 5px 0;
+}
+
+/* Fallback Message */
+#fallback {
+    text-align: center;
+    color: #d81b60;
+    margin-top: 20px;
+    font-weight: bold;
+}

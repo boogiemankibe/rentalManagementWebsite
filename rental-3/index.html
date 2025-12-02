@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rental Booking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="auth-section">
+        <!-- Sign Up Form -->
+        <div id="signup-section">
+            <h2>Sign Up</h2>
+            <form id="signup-form">
+                <input type="text" id="signup-username" placeholder="Username" required>
+                <input type="password" id="signup-password" placeholder="Password" required>
+                <button type="submit">Sign Up</button>
+                <p>Already have an account? <a href="#" id="show-login">Login</a></p>
+            </form>
+        </div>
+
+        <!-- Login Form -->
+        <div id="login-section" style="display: none;">
+            <h2>Login</h2>
+            <form id="login-form">
+                <input type="text" id="username" placeholder="Username" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button type="submit">Login</button>
+                <p>No account? <a href="#" id="show-signup">Sign Up</a></p>
+            </form>
+        </div>
+    </div>
+
+    <div id="houses-section" style="display: none;">
+        <h2>Available Houses</h2>
+        <input type="text" id="location-filter" placeholder="Filter by location">
+        <div id="houses-list"></div>
+    </div>
+
+    <!-- Fallback message if JS fails -->
+    <div id="fallback" style="text-align: center; color: red;">
+        If you see this, JavaScript or CSS might not be loading. Check file paths!
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

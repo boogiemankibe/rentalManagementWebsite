@@ -1,0 +1,51 @@
+{
+  "name": "rental-payment-test",
+  "version": "1.0.0",
+  "description": "Rental Payment System Test Suite",
+  "main": "src/server.js",
+  "type": "module",
+ "scripts": {
+    "test": "NODE_ENV=test jest --passWithNoTests",
+    "test:working": "NODE_ENV=test jest tests/basic.test.js tests/unit/logger.test.js tests/unit/helpers.test.js tests/unit/teanantBalance.test.js tests/integration/simple-payment.test.js",
+    "test:unit": "NODE_ENV=test jest tests/unit/ --passWithNoTests",
+    "test:integration": "NODE_ENV=test jest tests/integration/ --passWithNoTests --testTimeout=30000",
+    "test:basic": "NODE_ENV=test jest tests/basic.test.js",
+    "test:resolution": "NODE_ENV=test jest tests/unit/paymentResolution.test.js",
+    "test:simple": "NODE_ENV=test jest tests/integration/simple-payment.test.js"
+  },
+  "keywords": ["rental", "payment", "testing"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "moment-timezone": "^0.6.0",
+    "mongoose": "^8.19.2",
+    "winston": "^3.18.3"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "babel-jest": "^30.2.0",
+    "jest": "^30.2.0",
+    "mongodb-memory-server": "^10.3.0",
+    "nodemon": "^3.1.10",
+    "supertest": "^7.1.4"
+  },
+  "jest": {
+    "transform": {
+      "^.+\\.js$": "babel-jest"
+    },
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/tests/**/*.test.js"
+    ],
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/server.js"
+    ]
+  }
+}
